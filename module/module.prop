@@ -1,0 +1,6 @@
+id=reactorwall_priv
+name=ReactorWall Priv (堆顶频谱 整机混音)
+version=v8.70
+versionCode=150
+author=AZ3
+description=把堆顶频谱装进 /system/priv-app 并白名单 CAPTURE_AUDIO_OUTPUT，启用 REMOTE_SUBMIX 整机混音采集。刷完重启生效。

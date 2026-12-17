@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">堆顶频谱</string>
+    <string name="preview_title">预览</string>
+    <string name="wallpaper_desc">随手机内部播放的声音起伏的动态壁纸</string>
+</resources>

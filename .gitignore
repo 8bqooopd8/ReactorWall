@@ -1,0 +1,25 @@
+# 构建产物
+build/
+dist/
+*.apk
+*.idsig
+*.dex
+*.class
+
+# 签名材料：绝对不要提交（口令在签名时明文可见，keystore 泄露等于换不掉签名）
+keystore/
+*.jks
+*.keystore
+signing.properties
+
+# 本地验证工具与临时文件
+.glchk/
+*.o
+*.so
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+
+# 预览图体积大，截图放到 Releases
+preview/*.png
