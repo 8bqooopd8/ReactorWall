@@ -23,3 +23,5 @@ __pycache__/
 
 # 预览图体积大，截图放到 Releases
 preview/*.png
+# 参考图缓存（截图素材，不随源码发布）
+.ref/
