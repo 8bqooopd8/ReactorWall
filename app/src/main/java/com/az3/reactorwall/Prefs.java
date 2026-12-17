@@ -521,7 +521,7 @@ final class Prefs {
     }
 
     /** 公告版本：改一次公告就把这个数字 +1，铃铛上的未读点会自动重新亮起来。 */
-    static final int NOTICE_VER = 97;
+    static final int NOTICE_VER = 98;   // 98：公告加了灵感来源署名
 
     static int noticeSeen(Context c) {
         return get(c).getInt(K_NOTICE, 0);

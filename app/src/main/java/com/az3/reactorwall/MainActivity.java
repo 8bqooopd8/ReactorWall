@@ -1686,8 +1686,17 @@ public class MainActivity extends Activity {
         }
         root.addView(makers);
 
+        TextView credit = new TextView(this);
+        credit.setText("灵感来源：B 站 UP 主 Distorted_W《基于切尔诺贝利反应堆堆芯控制棒的音频可视化项目》"
+                + "（BV1CeYR65Evf）。本作借的是控制棒阵列随音频升降这个想法，代码为实现独立编写。");
+        credit.setTextColor(C_HINT);
+        credit.setTextSize(11);
+        credit.setLineSpacing(dp(3), 1f);
+        credit.setPadding(0, dp(14), 0, 0);
+        root.addView(credit);
+
         TextView footer = new TextView(this);
-        footer.setText("轻点=涟漪 · 双击=切风格 · 长按=蓄力(需在⑤开)  ·  v8.8");
+        footer.setText("轻点=涟漪 · 双击=切风格 · 长按=蓄力(需在⑤开)  ·  v8.71");
         footer.setTextColor(C_HINT);
         footer.setTextSize(11);
         footer.setPadding(0, dp(18), 0, 0);
@@ -3038,7 +3047,17 @@ public class MainActivity extends Activity {
         if (bell != null) bell.setDot(false);
 
         StringBuilder b = new StringBuilder();
-        b.append("【本版更新 · v8.8】\n")
+        b.append("【灵感来源】\n")
+                .append("· 这个 App 的点子来自 B 站 UP 主「Distorted_W」的一条视频：\n")
+                .append("  《【神人项目】基于切尔诺贝利反应堆堆芯控制棒的音频可视化项目》\n")
+                .append("  视频地址 bilibili.com/video/BV1CeYR65Evf（2026-09-12 发布）\n")
+                .append("· 他把反应堆控制棒阵列和实时频谱接在一起，做成了一个网页作品。\n")
+                .append("  本作只借「控制棒阵列随声音升降」这个想法本身：Android 实现、着色器、\n")
+                .append("  FFT 链路、界面全部是这个工程自己写的，跟原项目没有任何代码关系。\n")
+                .append("· 原视频是灵感出处，也是这套观感的起点，特此署名。\n\n")
+                .append("【本版更新 · v8.71】\n")
+                .append("· 公告与页底补上灵感来源与原作者署名\n\n")
+                .append("【本版更新 · v8.8】\n")
                 .append("· 所有弹窗换成冷蓝玻璃皮，不再有系统灰框\n")
                 .append("· 铃铛（这个）加了未读小点，改公告会重新亮\n")
                 .append("· 开关、滑杆统一成冷青色，不再是系统主题色\n")
