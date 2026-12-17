@@ -25,5 +25,4 @@ __pycache__/
 preview/*.png
 # 参考图缓存（截图素材，不随源码发布）
 .ref/
-preview/*.png
-!preview/41_wall_thumb.jpg
+preview/

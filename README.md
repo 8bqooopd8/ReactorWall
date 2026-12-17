@@ -7,8 +7,6 @@
 - 语言：Java 11 + GLSL ES 1.00
 - 当前版本：v8.70（versionCode 150）
 
-<p align="center"><img src="preview/41_wall_thumb.jpg" width="300" alt="针状穹顶"></p>
-
 ## 它长什么样
 
 两套主形态，各自独立存档、互不影响：
